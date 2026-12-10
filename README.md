@@ -1,16 +1,27 @@
-## Hi there 👋
+## Internship Experience
 
-<!--
-**sindhura2005/sindhura2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Machine Learning Intern — CODTECH IT SOLUTIONS
 
-Here are some ideas to get you started:
+June 2024 – July 2024
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Developed a housing price prediction model using
+  Linear Regression.
+- Implemented IMDb sentiment classification using
+  machine learning and deep learning algorithms.
+- Performed data preprocessing, feature extraction,
+  model training and performance evaluation.
+- Achieved a reported 89.20% test accuracy using
+  Logistic Regression.
+
+---
+
+## Certifications & Professional Development
+
+| Credential | Issuer | Year |
+|---|---|---|
+| Oracle Cloud Infrastructure 2025 Certified Generative AI Professional | Oracle | 2025 |
+| AI Azure – Internship Completion Certificate | Edunet Foundation, Microsoft Initiative & AICTE | 2025 |
+| Data Analytics Job Simulation | Deloitte – Forage | 2026 |
+| Programming Fundamentals using Python – Part 1 | Infosys Springboard | 2024 |
+
+---
