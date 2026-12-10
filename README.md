@@ -167,12 +167,12 @@ June 2024 – July 2024
 
 ## Certifications & Professional Development
 
-| Credential | Issuer | Year |
-|---|---|---|
-| Oracle Cloud Infrastructure 2025 Certified Generative AI Professional | Oracle | 2025 |
-| AI Azure — Internship Completion Certificate | Edunet Foundation, Microsoft Initiative & AICTE | 2025 |
-| Data Analytics Job Simulation | Deloitte — Forage | 2026 |
-| Programming Fundamentals using Python – Part 1 | Infosys Springboard | 2024 |
+| Credential | Issuer | Year | Certificate |
+|---|---|---|---|
+| Oracle Cloud Infrastructure 2025 Certified Generative AI Professional | Oracle | 2025 | [View Certificate](Oracle%20Generative%20AI.pdf) |
+| AI Azure — Internship Completion Certificate | Edunet Foundation, Microsoft Initiative & AICTE | 2025 | [View Certificate](Edunet%20AI%20Azure.pdf) |
+| Data Analytics Job Simulation | Deloitte — Forage | 2026 | [View Certificate](Deloite%20Data%20Analytics.pdf) |
+| Programming Fundamentals using Python – Part 1 | Infosys Springboard | 2024 | [View Certificate](Infosys%20Python.pdf) |
 
 ---
 
